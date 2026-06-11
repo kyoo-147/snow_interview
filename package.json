@@ -1,0 +1,23 @@
+{
+  "name": "rive-animation-player",
+  "version": "1.0.0",
+  "description": "Web player for Rive animations - The Sound of Coqui",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "serve": "npx http-server"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  },
+  "keywords": [
+    "rive",
+    "animation",
+    "web",
+    "player"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
